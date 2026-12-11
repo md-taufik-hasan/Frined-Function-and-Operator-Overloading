@@ -64,6 +64,8 @@ Important points
 •	Use friendship carefully because it creates a close relationship between a function and a class.
 
 <img width="900" height="315" alt="image" src="https://github.com/user-attachments/assets/b30579ae-7eba-41fc-ba13-92b0af076c0d" />
+
+
 Figure 2: Friendship is not inherited, mutual, or transitive.
 
 3. What Is Operator Overloading?
@@ -106,6 +108,7 @@ For a member overload, a + b is interpreted as a.operator+(b). For a non-member 
 
 <img width="900" height="383" alt="image" src="https://github.com/user-attachments/assets/2900af1d-5613-48b6-a27a-6e2e207cf93c" />
 
+
 Figure 3: How the compiler interprets a + b for member and non-member overloads.
 
 4. Friend Functions and Operators Together
@@ -113,6 +116,7 @@ Figure 3: How the compiler interprets a + b for member and non-member overloads.
 A friend operator is useful when an operator should be a non-member function but still needs access to private class data. A common example is the stream insertion operator <<.
 
 friend std::ostream& operator<<(std::ostream& out,
+
                                 const Student& student);
                                 
 
@@ -120,7 +124,10 @@ In the expression std::cout << student, the left operand is an output stream, no
 
 
 <img width="900" height="338" alt="image" src="https://github.com/user-attachments/assets/a715eb51-d107-4066-b458-b20f84e56738" />
+
+
 Figure 4: Returning the stream by reference allows chained output.
+
 
 
 
