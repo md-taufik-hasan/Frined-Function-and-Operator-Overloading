@@ -1,5 +1,4 @@
 1. Learning Objectives
-2. 
 After studying this guide, you should be able to:
 
 •	Explain why a class may declare a function as a friend.
@@ -20,18 +19,29 @@ Basic syntax:
 
 #include <iostream>
 
+
 class Box {
+
 private:
+
     int length;
+    
 
 public:
+
     explicit Box(int value) : length(value) {}
+    
     friend void showLength(const Box& box);
+    
 };
 
+
 void showLength(const Box& box) {
+
     std::cout << box.length << '\\n';
+    
 }
+
 
 <img width="900" height="405" alt="image" src="https://github.com/user-attachments/assets/86dedac1-5b2b-4ad3-b44f-1975b9a36cd7" />
 
